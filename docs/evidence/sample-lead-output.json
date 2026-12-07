@@ -1,0 +1,33 @@
+{
+  "firma": "",
+  "web_sitesi": "",
+  "okuma": "Dar -> Genis (Fallback)",
+  "sektor": "",
+  "urun_hizmetler": "",
+  "ozet": "",
+  "yetkili": "",
+  "adres": "",
+  "ihracat_yapiyor": null,
+  "uygunluk_notu": "",
+  "eposta": "",
+  "telefon": "",
+  "ham_karakter": 0,
+  "gonderilen_karakter": 0,
+  "tam_okuma_token": 0,
+  "gonderilen_token": 0,
+  "ileri_token": 0,
+  "token_tasarrufu_yuzde": null,
+  "kritik_eksik": true,
+  "hata": ""
+}
+```[cite: 120]
+
+#### 4. `references/kaynaklar.md`
+
+```markdown
+# Çalışma Kaynakları ve Referanslar
+
+- **Workflow Kaynağı (Gumroad):** https://aliilhann.gumroad.com/l/swxecx[cite: 114]
+- **Otomasyon Motoru:** Self-Hosted n8n[cite: 119]
+- **Web Kazıma Katmanı:** Yerel Firecrawl API[cite: 117, 119]
+- **Yapay Zekâ Modeli:** Gemini (`Gemini 3.8 Flash` yapılandırması)[cite: 119]
